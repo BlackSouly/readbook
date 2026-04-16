@@ -1,0 +1,23 @@
+{
+  "name": "jjband3",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "probe": "tsx src/scripts/spike.ts",
+    "probe:capture": "tsx src/scripts/capture-annotations-page.ts",
+    "probe:copy-notes": "tsx src/scripts/copy-all-notes.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "playwright": "^1.54.2",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}

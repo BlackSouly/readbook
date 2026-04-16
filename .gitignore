@@ -1,0 +1,8 @@
+node_modules/
+.local/
+runtime/
+artifacts/
+data/
+dist/
+coverage/
+*.log
